@@ -43,8 +43,8 @@ document.querySelectorAll('.loc-card').forEach(btn => {
 
 const totalFirstEl = document.getElementById('total');
 
-
 const meetings = document.getElementById('meetings');
+
 const totalSocialMonthlyEl = document.getElementById('totalSocialMonthly');
 const totalSocialOneTimeEl = document.getElementById('totalSocialOneTime');
 
@@ -88,7 +88,6 @@ function calc() {
     const newProfileEl = document.querySelector('#newProfile input[type="checkbox"]');
     const sponsorsEl = document.querySelector('#findSponsor input[type="checkbox"]');
     const meetingsEl = document.querySelector('#meetings');
-
     const contractChecked = !!(contractEl && contractEl.checked);
     const dmChecked = !!(dmEl && dmEl.checked);
     const calendarChecked = !!(calendarEl && calendarEl.checked);
@@ -96,7 +95,6 @@ function calc() {
     const newProfileChecked = !!(newProfileEl && newProfileEl.checked);
     const sponsorsChecked = !!(sponsorsEl && sponsorsEl.checked);
     const meetingsCount = Math.max(0, Math.min(999, toInt(meetingsEl)));
-
     let totalSocialMonthly = 0;
     let totalSocialOneTime = 0;
     if (contractChecked) totalSocialOneTime += PRICES.contractFee;

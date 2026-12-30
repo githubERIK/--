@@ -1,50 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
+        <loc>https://creatissimi.eu/</loc>
+        <lastmod>2026-12-30</lastmod>
+    </url>
+    <url>
+        <loc>https://creatissimi.eu/index.en.html</loc>
+        <lastmod>2026-12-30</lastmod>
+    </url>
+    <url>
         <loc>https://creatissimi.eu/resources/video_marketing.html</loc>
-        <lastmod>2026-02-15</lastmod>
+        <lastmod>2026-12-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://creatissimi.eu/materjalid/video_marketing.html</loc>
-        <lastmod>2026-02-15</lastmod>
+        <lastmod>2026-12-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://creatissimi.eu/resources/sports_photo.html</loc>
-        <lastmod>2026-02-15</lastmod>
+        <lastmod>2026-12-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://creatissimi.eu/materjalid/spordifoto.html</loc>
-        <lastmod>2026-02-15</lastmod>
+        <lastmod>2026-12-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://creatissimi.eu/resources/content_calendar.html</loc>
-        <lastmod>2026-02-15</lastmod>
+        <lastmod>2026-12-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://creatissimi.eu/materjalid/sisukalender.html</loc>
-        <lastmod>2026-02-15</lastmod>
+        <lastmod>2026-12-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://creatissimi.eu/resources/call_to_action.html</loc>
-        <lastmod>2026-02-15</lastmod>
+        <lastmod>2026-12-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://creatissimi.eu/materjalid/kutse_tegevusele.html</loc>
-        <lastmod>2026-02-15</lastmod>
+        <lastmod>2026-12-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -60,22 +68,8 @@
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-        <url>
-        <loc>https://creatissimi.eu/waitlist/start.html</loc>
-        <lastmod>2026-03-01</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://creatissimi.eu/ootenimekiri/alustan.html</loc>
-        <lastmod>2026-03-01</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
     <url>
         <loc>https://creatissimi.eu/qr/index.html</loc>
-        <lastmod>2026-03-25</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
+        <lastmod>2026-12-30</lastmod>
     </url>
 </urlset>

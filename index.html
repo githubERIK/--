@@ -1,51 +1,1246 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="et">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="canonical" href="https://creatissimi.eu/index.en.html">
-    <title>Creatissimi Marketing</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="canonical" href="https://creatissimi.eu/">
+  <meta name="description" content="Spordifotod, videod ja Instagrami haldus Tartu spordiettevõtetele ning ürituste korraldajatele.">
 
-    <!-- Open Graph Tags -->
-    <meta property="og:title" content="Creatissimi Marketing">
-    <meta property="og:description" content="Muuda oma toode, teenus või sündmus kaasahaaravateks videoteks">
-    <meta property="og:url" content="https://creatissimi.eu">
-    <meta property="og:image" content="https://creatissimi.eu/creatissimi_black_on_white.svg">
-    <meta property="og:type" content="website">
-    <meta property="og:logo" content="https://creatissimi.eu/creatissimi_logo_black_320_320.png">
+  <!-- Open Graph Tags -->
+  <meta property="og:title" content="Sotsiaalmeedia haldus Tartus | Creatissimi">
+  <meta property="og:description" content="Spordifotod, videod ja Instagrami haldus Tartu spordiettevõtetele ning ürituste korraldajatele.">
+  <meta property="og:url" content="https://creatissimi.eu/">
+  <meta property="og:image" content="https://creatissimi.eu/creatissimi_black_on_white.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:logo" content="https://creatissimi.eu/creatissimi_logo_black_320_320.png">
 
-    <!-- Twitter/X Card Tags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Creatissimi Marketing">
-    <meta name="twitter:description" content="Muuda oma toode, teenus või sündmus kaasahaaravateks videoteks">
-    <meta name="twitter:image" content="https://creatissimi.eu/creatissimi_logo_black_320_320.png">
-    <meta name="twitter:site" content="https://creatissimi.eu">
+  <!-- Twitter/X Card Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sotsiaalmeedia haldus Tartus | Creatissimi">
+  <meta name="twitter:description" content="Spordifotod, videod ja Instagrami haldus Tartu spordiettevõtetele ning ürituste korraldajatele.">
+  <meta name="twitter:image" content="https://creatissimi.eu/creatissimi_logo_black_320_320.png">
+  <meta name="twitter:site" content="https://creatissimi.eu">
 
-    <script type="application/ld+json">
-        {
-          "@context": "https://schema.org",
-          "@type": "Organization",
-          "url": "https://creatissimi.eu",
-          "sameAs": ["https://instagram.com/creatissimi_marketing", "https://ariregister.rik.ee/est/company/17319361/Creatissimi-Marketing-O%C3%9C"],
-          "logo": "https://creatissimi.eu/creatissimi_black_on_white.svg",
-          "name": "Creatissimi Marketing",
-          "description": "Muuda oma toode, teenus või sündmus kaasahaaravateks videoteks",
-          "email": "info@creatissimi.eu",
-          "taxID": "17319361"
-        }
-    </script>
+  <title>Sotsiaalmeedia haldus Tartus | Creatissimi</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="preload" as="image" fetchpriority="high" href="videos/prillid/prillid.png_1080x1920.webp">
+  <link rel="preload" as="image" fetchpriority="high" href="videos/photoshoot/photoshoot.png_1080x1920.webp">
+  <link rel="preload" as="image" fetchpriority="high" href="videos/poks/poks.png_1080x1920.webp">
+  <link rel="preload" as="image" fetchpriority="high" href="videos/padel/padel.png_1080x1920.webp">
+  <link rel="preload" href="fonts/subsetAlexBrush.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+  <style>
+    :root {
+      --card: #ffffff;
+      --muted: #64748b;
+      --accent: #7c5cff;
+      --max-width: 95vw;
+      --transition: 260ms cubic-bezier(.2, .9, .3, 1);
+      color-scheme: light;
+    }
 
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            var userLang = navigator.language || navigator.userLanguage;
-            if (userLang.startsWith('et')) {
-                window.location.href = 'index.et.html';
-            } else {
-                window.location.href = 'index.en.html';
-            }
-        });
-    </script>
+    @font-face {
+      font-family: "Alex Brush";
+      src: url("fonts/subsetAlexBrush.woff2") format("woff2");
+      font-display: swap;
+    }
+
+    .topbar .title {
+      font-family: "Alex Brush", serif;
+      font-weight: 600;
+      font-size: clamp(1.9rem, 3.2vw, 2.6rem);
+      line-height: 1;
+      padding-right: 6px;
+      transform-origin: left center;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      color: #0f1724;
+    }
+
+    .title--large {
+      display: inline-block;
+    }
+
+    .title--medium {
+      display: none;
+    }
+
+    @media screen and (max-width: 789px) {
+      .title--large {
+        display: none;
+      }
+
+      .title--medium {
+        display: inline-block;
+      }
+    }
+
+
+    body {
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, #ffffff, #f1f5f9);
+      line-height: 1.35;
+      padding-bottom: 80px;
+      margin-left: 0;
+      margin-right: 0;
+    }
+
+    .wrap {
+      max-width: var(--max-width);
+      margin: 28px auto;
+    }
+
+    @media (max-width:720px) {
+
+      .wrap {
+        padding-left: 12px;
+        padding-right: 12px;
+      }
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      background-color: white;
+      z-index: 100;
+      padding: 0 clamp(12px, 4vw, 48px);
+    }
+
+    .topbar__nav {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      line-height: 0;
+    }
+
+    .topbar--shadow {
+      box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px
+    }
+
+    .waitlist-button--menu {
+      display: none;
+    }
+
+    .services-link {
+      display: none;
+    }
+
+    .topbar--scrolled .waitlist-button--menu,
+    .topbar--scrolled .services-link {
+      display: inline-flex;
+    }
+
+    .topbar__nav .waitlist-button {
+      margin: 0;
+      padding: 9px 14px;
+      font-size: 0.9rem;
+      line-height: 1.2;
+    }
+
+    .topbar__nav .services-link {
+      align-items: center;
+      justify-content: center;
+      padding: 9px 14px;
+      border: 1px solid #d8d1fb;
+      border-radius: 20px;
+      background: #f7f5ff;
+      color: #5b45c6;
+      font-size: 0.9rem;
+      line-height: 1.2;
+    }
+
+    .topbar__nav > .navlink {
+      line-height: 1.2;
+    }
+
+    .navlink {
+      color: var(--muted);
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 10px;
+      transition: all var(--transition);
+      font-size: 1rem;
+    }
+
+    .navlink:hover {
+      color: black;
+      background: rgba(2, 6, 23, 0.02)
+    }
+
+    .call-to-action {
+      max-width: 950px;
+      text-align: center;
+      font-weight: 750;
+      font-size: clamp(2.25rem, 6vw, 4.5rem);
+      line-height: 1.08;
+      letter-spacing: -0.045em;
+      margin: clamp(32px, 5vw, 56px) auto 0;
+    }
+
+    .hero-offer {
+      text-align: center;
+      max-width: 820px;
+      margin: 24px auto 40px;
+    }
+
+    .hero-offer__actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-offer .waitlist-button,
+    .hero-offer .contact-email,
+    .hero-offer__services {
+      display: inline-flex;
+      min-height: 48px;
+      box-sizing: border-box;
+      align-items: center;
+      justify-content: center;
+      padding: 0 20px;
+      border-radius: 24px;
+      font-size: 1rem;
+      font-weight: 650;
+      line-height: 1.2;
+      transition: transform 0.2s, background-color 0.2s, border-color 0.2s;
+    }
+
+    .hero-offer .waitlist-button {
+      margin: 0;
+      background: var(--accent);
+      color: white;
+    }
+
+    .hero-offer .waitlist-button:hover,
+    .hero-offer .contact-email:hover,
+    .hero-offer__services:hover {
+      transform: translateY(-2px);
+    }
+
+    .hero-offer .contact-email,
+    .hero-offer__services {
+      border: 1px solid #cbd5e1;
+      background: white;
+      color: #334155;
+      text-decoration: none;
+    }
+
+    @media (max-width: 510px) {
+      .topbar__nav {
+        gap: 2px;
+      }
+
+      .topbar__nav .waitlist-button {
+        padding: 8px 10px;
+        font-size: 0.8rem;
+      }
+
+      .topbar__nav .navlink {
+        padding: 8px 6px;
+        font-size: 0.85rem;
+      }
+
+      .topbar__nav .services-link {
+        padding: 8px 10px;
+        font-size: 0.8rem;
+      }
+
+      .hero-offer__actions {
+        align-items: stretch;
+        flex-direction: column;
+        max-width: 340px;
+        margin-inline: auto;
+      }
+    }
+
+    .carousel-controls {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+      margin-top: 10px;
+    }
+
+
+    @media (min-width: 901px) {
+      .carousel-controls {
+        display: none;
+      }
+
+      .carousel-track {
+        justify-content: center;
+      }
+    }
+
+    .carousel-track {
+      overflow-x: auto;
+      display: flex;
+      overflow: hidden;
+      gap: 14px;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      padding-bottom: 6px;
+      touch-action: pan-y;
+      align-items: flex-start;
+      padding: 12px 6px;
+    }
+
+    .carousel-btn {
+      background: transparent;
+      border: 1px solid rgba(2, 6, 23, 0.06);
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .carousel-item {
+      flex: 0 0 10px;
+      overflow: hidden;
+      cursor: pointer;
+      border-radius: 14px;
+      position: relative;
+    }
+
+    @media (max-height: 640px) {
+      .carousel-item {
+        flex: 0 0 180px;
+      }
+    }
+
+    /* iPhone SE */
+    @media (max-width: 375px) {
+      .carousel-item {
+        flex: 0 0 280px;
+      }
+    }
+
+    /* iPhone 12 Pro */
+    @media (max-width: 390px) and (min-height: 844px) {
+      .carousel-item {
+        flex: 0 0 260px;
+      }
+    }
+
+    @media (min-width: 391px) and (max-width: 700px) and (min-height: 641px) {
+      .carousel-item {
+        flex: 0 0 300px;
+      }
+    }
+
+    @media (min-width: 391px) and (max-width: 700px) and (min-height: 969px) {
+      .carousel-item {
+        flex: 0 0 390px;
+      }
+    }
+
+    @media (min-width: 701px) and (max-width: 900px) and (min-height: 641px) {
+      .carousel-item {
+        flex: 0 0 300px;
+      }
+    }
+
+
+    @media (min-width: 701px) and (max-width: 900px) and (min-height: 969px) {
+      .carousel-item {
+        flex: 0 0 490px;
+      }
+    }
+
+    @media (min-width: 901px) and (min-height: 641px) {
+      .carousel-item {
+        flex: 0 0 180px;
+      }
+    }
+
+    @media (min-width: 901px) and (min-height: 725px) {
+      .carousel-item {
+        flex: 1;
+      }
+    }
+
+    .carousel-item video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .carousel-item .overlay {
+      color: white;
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: start;
+      background: linear-gradient(0deg, rgba(15, 23, 36, 0.45), transparent 15%);
+      pointer-events: none;
+      font-weight: 700;
+      padding: 12px;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 20px
+    }
+
+    .muted-small {
+      color: var(--muted);
+      font-size: 13px
+    }
+
+    .footer-resources h4 {
+      margin-bottom: 0px;
+    }
+
+    .waitlist-button {
+      background-color: var(--accent);
+      color: white;
+      border-radius: 20px;
+      padding: 14px 10px;
+      text-decoration: none;
+      margin-left: 10px;
+      transition: background-color 0.3s;
+      transition: transform 0.2s;
+      font-size: 20px;
+    }
+
+    .waitlist-button:hover {
+      transform: scale(1.1);
+    }
+
+    .waitlist-button--contact {
+      padding: 4px 10px;
+    }
+
+    .waitlist-contact {
+      display: none;
+      margin: 20px 0 40px 0;
+    }
+
+    @media (max-width: 510px) {
+      .waitlist-contact {
+        display: flex;
+        justify-content: center;
+      }
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .center-contact#customers {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      align-items: start;
+      gap: 16px;
+      max-width: 1600px;
+      margin-inline: auto;
+    }
+
+    #customers > .contact-title {
+      grid-column: 1 / -1;
+      color: #0f1724;
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    @media (min-width: 720px) {
+      .center-contact#customers {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1120px) {
+      .center-contact#customers {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1500px) {
+      .center-contact#customers {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    .customer {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 12px;
+      min-width: 0;
+      padding: 14px;
+      border: 1px solid rgba(2, 6, 23, 0.08);
+      border-radius: 12px;
+      background: #f8fafc;
+    }
+
+    .social-heading {
+      margin: 0;
+      text-align: center;
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .instagram-post {
+      width: 100%;
+      max-width: 540px;
+      min-width: 0;
+      margin-inline: auto;
+    }
+
+    @media (max-width: 600px) {
+      .center-contact#customers {
+        padding: 12px;
+      }
+
+      .customer {
+        padding: 8px;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="style_about.css">
+
+  <link rel="alternate" hreflang="en" href="https://creatissimi.eu/index.en.html">
+  <link rel="alternate" hreflang="et" href="https://creatissimi.eu/">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "url": "https://creatissimi.eu",
+      "sameAs": ["https://instagram.com/creatissimi_marketing", "https://ariregister.rik.ee/est/company/17319361/Creatissimi-Marketing-O%C3%9C"],
+      "logo": "https://creatissimi.eu/creatissimi_black_on_white.svg",
+      "name": "Creatissimi Marketing",
+      "description": "Sotsiaalmeedia haldus Tartus",
+      "email": "info@creatissimi.eu",
+      "taxID": "17319361"
+    }
+  </script>
 </head>
+
+<body>
+
+  <div class="topbar">
+    <div class="title">
+      <span class="title--large">Creatissimi Marketing</span>
+      <span class="title--medium">Creatissimi</span>
+    </div>
+    <nav aria-label="Main navigation" class="topbar__nav">
+      <a href="ootenimekiri/alustan.html" class="waitlist-button waitlist-button--menu">Liitun ootenimekirjaga</a>
+      <a class="navlink services-link" href="#services">Teenused</a>
+      <a class="navlink" href="index.en.html"
+        hreflang="en">EN</a>
+    </nav>
+  </div>
+
+  <h1 class="call-to-action wrap">Sotsiaalmeedia haldus Tartus</h1>
+
+  <section class="hero-offer wrap">
+    <div class="hero-offer__actions">
+      <a href="ootenimekiri/alustan.html" class="waitlist-button">Liitun ootenimekirjaga</a>
+      <a href="mailto:info@creatissimi.eu" class="contact-email hero-offer__email">Kirjuta: info@creatissimi.eu</a>
+      <a href="#services" class="hero-offer__services">Vaata teenuseid ja hindu</a>
+    </div>
+  </section>
+
+  <article class="carousel wrap" id="carousel" aria-label="Marketing Videos">
+    <div class="carousel-controls">
+      <button class="carousel-btn" id="prevBtn" aria-label="Eelnev">◀</button>
+      <button class="carousel-btn" id="nextBtn" aria-label="Järgnev">▶</button>
+    </div>
+    <div class="carousel-track" id="carouselTrack">
+      <div class="carousel-item">
+        <video id="productDemoVideo" muted preload="metadata" playsinline loop
+          poster="videos/prillid/prillid.png_1080x1920.webp">
+          <source src="videos/prillid/prillid.mov_360x640.mp4" type="video/mp4" media="(height <= 340px)">
+          <source src="videos/prillid/prillid.mov_480x854.mp4" type="video/mp4" media="(height <= 554px)">
+          <source src="videos/prillid/prillid.mov_720x1280.mp4" type="video/mp4" media="(height <= 980px)">
+          <source src="videos/prillid/prillid.mov_1080x1920.mp4" type="video/mp4" media="(height > 981px)">
+          Teie veebilehitseja ei toeta HTML5 video.
+        </video>
+        <div class="overlay">
+          <div class="title">Toote demo</div>
+          <div class="muted-small">Puuduta vaatamiseks</div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <video id="photoshootVideo" muted preload="metadata" playsinline loop
+          poster="videos/photoshoot/photoshoot.png_1080x1920.webp">
+          <source src="videos/photoshoot/photoshoot.mov_360x640.mp4" type="video/mp4" media="(height <= 340px)">
+          <source src="videos/photoshoot/photoshoot.mov_480x854.mp4" type="video/mp4" media="(height <= 554px)">
+          <source src="videos/photoshoot/photoshoot.mov_720x1280.mp4" type="video/mp4" media="(height <= 980px)">
+          <source src="videos/photoshoot/photoshoot.mov_1080x1920.mp4" type="video/mp4" media="(height > 981px)">
+          Teie veebilehitseja ei toeta HTML5 video.
+        </video>
+        <div class="overlay">
+          <div class="title">Kõrgem Kunstikool Pallas, fotograaf Kaimar Tauri Tamm</div>
+          <div class="muted-small">Puuduta vaatamiseks</div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <video id="boxingVideo" muted preload="metadata" playsinline loop poster="videos/poks/poks.png_1080x1920.webp">
+          <source src="videos/poks/poks.mov_360x640.mp4" type="video/mp4" media="(height <= 340px)">
+          <source src="videos/poks/poks.mov_480x854.mp4" type="video/mp4" media="(height <= 554px)">
+          <source src="videos/poks/poks.mov_720x1280.mp4" type="video/mp4" media="(height <= 980px)">
+          <source src="videos/poks/poks.mov_1080x1920.mp4" type="video/mp4" media="(height > 981px)">
+          Teie veebilehitseja ei toeta HTML5 video.
+        </video>
+        <div class="overlay">
+          <div class="title">Tartu Poksiklubi</div>
+          <div class="muted-small">Puuduta vaatamiseks</div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <video id="padelVideo" muted preload="metadata" playsinline loop poster="videos/padel/padel.png_1080x1920.webp">
+          <source src="videos/padel/padel.mov_360x640.mp4" type="video/mp4" media="(height <= 340px)">
+          <source src="videos/padel/padel.mov_480x854.mp4" type="video/mp4" media="(height <= 554px)">
+          <source src="videos/padel/padel.mov_720x1280.mp4" type="video/mp4" media="(height <= 980px)">
+          <source src="videos/padel/padel.mov_1080x1920.mp4" type="video/mp4" media="(height > 981px)">
+          Teie veebilehitseja ei toeta HTML5 video.
+        </video>
+        <div class="overlay">
+          <div class="title">Padel Tartu Hispaania laager</div>
+          <div class="muted-small">Puuduta vaatamiseks</div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <section class="card center-contact" id="customers">
+    <h2 class="contact-title">Kliendid</h2>
+    <div class="customer">
+      <div class="social-heading">
+        <span>Haldan </span>
+        <a href="https://padeltartu.ee">PadelTartu</a> sotsiaalmeediat
+      </div>
+      <div class="instagram-post">
+        <blockquote class="instagram-media" data-instgrm-captioned
+          data-instgrm-permalink="https://www.instagram.com/p/DfUbkjCDbZq/?utm_source=ig_embed&amp;utm_campaign=loading"
+          data-instgrm-version="14"
+          style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);">
+          <div style="padding:16px;"> <a
+              href="https://www.instagram.com/p/DfUbkjCDbZq/?utm_source=ig_embed&amp;utm_campaign=loading"
+              style=" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;"
+              target="_blank">
+              <div style=" display: flex; flex-direction: row; align-items: center;">
+                <div
+                  style="background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 40px; margin-right: 14px; width: 40px;">
+                </div>
+                <div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center;">
+                  <div
+                    style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 100px;">
+                  </div>
+                  <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 60px;">
+                  </div>
+                </div>
+              </div>
+              <div style="padding: 19% 0;"></div>
+              <div style="display:block; height:50px; margin:0 auto 12px; width:50px;"><svg width="50px" height="50px"
+                  viewBox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg"
+                  xmlns:xlink="https://www.w3.org/1999/xlink">
+                  <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                    <g transform="translate(-511.000000, -20.000000)" fill="#000000">
+                      <g>
+                        <path
+                          d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631">
+                        </path>
+                      </g>
+                    </g>
+                  </g>
+                </svg></div>
+              <div style="padding-top: 8px;">
+                <div
+                  style=" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;">
+                  View this post on Instagram</div>
+              </div>
+              <div style="padding: 12.5% 0;"></div>
+              <div style="display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;">
+                <div>
+                  <div
+                    style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);">
+                  </div>
+                  <div
+                    style="background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;">
+                  </div>
+                  <div
+                    style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);">
+                  </div>
+                </div>
+                <div style="margin-left: 8px;">
+                  <div style=" background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 20px; width: 20px;">
+                  </div>
+                  <div
+                    style=" width: 0; height: 0; border-top: 2px solid transparent; border-left: 6px solid #f4f4f4; border-bottom: 2px solid transparent; transform: translateX(16px) translateY(-4px) rotate(30deg)">
+                  </div>
+                </div>
+                <div style="margin-left: auto;">
+                  <div
+                    style=" width: 0px; border-top: 8px solid #F4F4F4; border-right: 8px solid transparent; transform: translateY(16px);">
+                  </div>
+                  <div
+                    style=" background-color: #F4F4F4; flex-grow: 0; height: 12px; width: 16px; transform: translateY(-4px);">
+                  </div>
+                  <div
+                    style=" width: 0; height: 0; border-top: 8px solid #F4F4F4; border-left: 8px solid transparent; transform: translateY(-4px) translateX(8px);">
+                  </div>
+                </div>
+              </div>
+              <div
+                style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center; margin-bottom: 24px;">
+                <div
+                  style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 224px;">
+                </div>
+                <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 144px;">
+                </div>
+              </div>
+            </a>
+            <p
+              style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;">
+              <a href="https://www.instagram.com/p/DfUbkjCDbZq/?utm_source=ig_embed&amp;utm_campaign=loading"
+                style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none;"
+                target="_blank">A post shared by PadelTartu (@padeltartu)</a>
+            </p>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+
+    <div class="customer">
+      <div class="social-heading">
+        <span>Haldan </span>
+        <a href="https://mktennis.ee">MK Tennis</a> sotsiaalmeediat
+      </div>
+      <div class="instagram-post">
+        <blockquote class="instagram-media" data-instgrm-captioned
+          data-instgrm-permalink="https://www.instagram.com/reel/De9k37_N3lK/?utm_source=ig_embed&amp;utm_campaign=loading"
+          data-instgrm-version="14"
+          style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);">
+          <div style="padding:16px;"> <a
+              href="https://www.instagram.com/reel/De9k37_N3lK/?utm_source=ig_embed&amp;utm_campaign=loading"
+              style=" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;"
+              target="_blank">
+              <div style=" display: flex; flex-direction: row; align-items: center;">
+                <div
+                  style="background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 40px; margin-right: 14px; width: 40px;">
+                </div>
+                <div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center;">
+                  <div
+                    style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 100px;">
+                  </div>
+                  <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 60px;">
+                  </div>
+                </div>
+              </div>
+              <div style="padding: 19% 0;"></div>
+              <div style="display:block; height:50px; margin:0 auto 12px; width:50px;"><svg width="50px" height="50px"
+                  viewBox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg"
+                  xmlns:xlink="https://www.w3.org/1999/xlink">
+                  <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                    <g transform="translate(-511.000000, -20.000000)" fill="#000000">
+                      <g>
+                        <path
+                          d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631">
+                        </path>
+                      </g>
+                    </g>
+                  </g>
+                </svg></div>
+              <div style="padding-top: 8px;">
+                <div
+                  style=" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;">
+                  View this post on Instagram</div>
+              </div>
+              <div style="padding: 12.5% 0;"></div>
+              <div style="display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;">
+                <div>
+                  <div
+                    style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);">
+                  </div>
+                  <div
+                    style="background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;">
+                  </div>
+                  <div
+                    style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);">
+                  </div>
+                </div>
+                <div style="margin-left: 8px;">
+                  <div style=" background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 20px; width: 20px;">
+                  </div>
+                  <div
+                    style=" width: 0; height: 0; border-top: 2px solid transparent; border-left: 6px solid #f4f4f4; border-bottom: 2px solid transparent; transform: translateX(16px) translateY(-4px) rotate(30deg)">
+                  </div>
+                </div>
+                <div style="margin-left: auto;">
+                  <div
+                    style=" width: 0px; border-top: 8px solid #F4F4F4; border-right: 8px solid transparent; transform: translateY(16px);">
+                  </div>
+                  <div
+                    style=" background-color: #F4F4F4; flex-grow: 0; height: 12px; width: 16px; transform: translateY(-4px);">
+                  </div>
+                  <div
+                    style=" width: 0; height: 0; border-top: 8px solid #F4F4F4; border-left: 8px solid transparent; transform: translateY(-4px) translateX(8px);">
+                  </div>
+                </div>
+              </div>
+              <div
+                style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center; margin-bottom: 24px;">
+                <div
+                  style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 224px;">
+                </div>
+                <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 144px;">
+                </div>
+              </div>
+            </a>
+            <p
+              style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;">
+              <a href="https://www.instagram.com/reel/De9k37_N3lK/?utm_source=ig_embed&amp;utm_campaign=loading"
+                style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none;"
+                target="_blank">A post shared by MK Tennis (@mktennis)</a>
+            </p>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+
+    <div class="customer">
+      <div class="social-heading">
+        <span>Haldan </span>
+        <a href="https://tartupoksiklubi.ee">Tartu Poksiklubi</a> sotsiaalmeediat
+      </div>
+      <div class="instagram-post">
+        <blockquote class="instagram-media" data-instgrm-captioned
+          data-instgrm-permalink="https://www.instagram.com/p/DfNJS_Zjrfh/?utm_source=ig_embed&amp;utm_campaign=loading"
+          data-instgrm-version="14"
+          style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);">
+          <div style="padding:16px;"> <a
+              href="https://www.instagram.com/p/DfNJS_Zjrfh/?utm_source=ig_embed&amp;utm_campaign=loading"
+              style=" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;"
+              target="_blank">
+              <div style=" display: flex; flex-direction: row; align-items: center;">
+                <div
+                  style="background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 40px; margin-right: 14px; width: 40px;">
+                </div>
+                <div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center;">
+                  <div
+                    style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 100px;">
+                  </div>
+                  <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 60px;">
+                  </div>
+                </div>
+              </div>
+              <div style="padding: 19% 0;"></div>
+              <div style="display:block; height:50px; margin:0 auto 12px; width:50px;"><svg width="50px" height="50px"
+                  viewBox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg"
+                  xmlns:xlink="https://www.w3.org/1999/xlink">
+                  <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                    <g transform="translate(-511.000000, -20.000000)" fill="#000000">
+                      <g>
+                        <path
+                          d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631">
+                        </path>
+                      </g>
+                    </g>
+                  </g>
+                </svg></div>
+              <div style="padding-top: 8px;">
+                <div
+                  style=" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;">
+                  View this post on Instagram</div>
+              </div>
+              <div style="padding: 12.5% 0;"></div>
+              <div style="display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;">
+                <div>
+                  <div
+                    style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);">
+                  </div>
+                  <div
+                    style="background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;">
+                  </div>
+                  <div
+                    style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);">
+                  </div>
+                </div>
+                <div style="margin-left: 8px;">
+                  <div style=" background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 20px; width: 20px;">
+                  </div>
+                  <div
+                    style=" width: 0; height: 0; border-top: 2px solid transparent; border-left: 6px solid #f4f4f4; border-bottom: 2px solid transparent; transform: translateX(16px) translateY(-4px) rotate(30deg)">
+                  </div>
+                </div>
+                <div style="margin-left: auto;">
+                  <div
+                    style=" width: 0px; border-top: 8px solid #F4F4F4; border-right: 8px solid transparent; transform: translateY(16px);">
+                  </div>
+                  <div
+                    style=" background-color: #F4F4F4; flex-grow: 0; height: 12px; width: 16px; transform: translateY(-4px);">
+                  </div>
+                  <div
+                    style=" width: 0; height: 0; border-top: 8px solid #F4F4F4; border-left: 8px solid transparent; transform: translateY(-4px) translateX(8px);">
+                  </div>
+                </div>
+              </div>
+              <div
+                style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center; margin-bottom: 24px;">
+                <div
+                  style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 224px;">
+                </div>
+                <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 144px;">
+                </div>
+              </div>
+            </a>
+            <p
+              style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;">
+              <a href="https://www.instagram.com/p/DfNJS_Zjrfh/?utm_source=ig_embed&amp;utm_campaign=loading"
+                style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none;"
+                target="_blank">A post shared by MTÜ Tartu Poksiklubi (@tartu_poksiklubi)</a>
+            </p>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+
+    <div class="customer">
+      <div class="social-heading">
+        <span>Haldan </span>
+        <a href="https://www.instagram.com/raitrackets">RaitRackets</a> sotsiaalmeediat
+      </div>
+      <div class="instagram-post">
+        <blockquote class="instagram-media" data-instgrm-captioned
+          data-instgrm-permalink="https://www.instagram.com/reel/Dc3mwqxKmCX/?utm_source=ig_embed&amp;utm_campaign=loading"
+          data-instgrm-version="14"
+          style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);">
+          <div style="padding:16px;"> <a
+              href="https://www.instagram.com/reel/Dc3mwqxKmCX/?utm_source=ig_embed&amp;utm_campaign=loading"
+              style=" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;"
+              target="_blank">
+              <div style=" display: flex; flex-direction: row; align-items: center;">
+                <div
+                  style="background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 40px; margin-right: 14px; width: 40px;">
+                </div>
+                <div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center;">
+                  <div
+                    style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 100px;">
+                  </div>
+                  <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 60px;">
+                  </div>
+                </div>
+              </div>
+              <div style="padding: 19% 0;"></div>
+              <div style="display:block; height:50px; margin:0 auto 12px; width:50px;"><svg width="50px" height="50px"
+                  viewBox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg"
+                  xmlns:xlink="https://www.w3.org/1999/xlink">
+                  <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                    <g transform="translate(-511.000000, -20.000000)" fill="#000000">
+                      <g>
+                        <path
+                          d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631">
+                        </path>
+                      </g>
+                    </g>
+                  </g>
+                </svg></div>
+              <div style="padding-top: 8px;">
+                <div
+                  style=" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;">
+                  View this post on Instagram</div>
+              </div>
+              <div style="padding: 12.5% 0;"></div>
+              <div style="display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;">
+                <div>
+                  <div
+                    style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);">
+                  </div>
+                  <div
+                    style="background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;">
+                  </div>
+                  <div
+                    style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);">
+                  </div>
+                </div>
+                <div style="margin-left: 8px;">
+                  <div style=" background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 20px; width: 20px;">
+                  </div>
+                  <div
+                    style=" width: 0; height: 0; border-top: 2px solid transparent; border-left: 6px solid #f4f4f4; border-bottom: 2px solid transparent; transform: translateX(16px) translateY(-4px) rotate(30deg)">
+                  </div>
+                </div>
+                <div style="margin-left: auto;">
+                  <div
+                    style=" width: 0px; border-top: 8px solid #F4F4F4; border-right: 8px solid transparent; transform: translateY(16px);">
+                  </div>
+                  <div
+                    style=" background-color: #F4F4F4; flex-grow: 0; height: 12px; width: 16px; transform: translateY(-4px);">
+                  </div>
+                  <div
+                    style=" width: 0; height: 0; border-top: 8px solid #F4F4F4; border-left: 8px solid transparent; transform: translateY(-4px) translateX(8px);">
+                  </div>
+                </div>
+              </div>
+              <div
+                style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center; margin-bottom: 24px;">
+                <div
+                  style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 224px;">
+                </div>
+                <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 144px;">
+                </div>
+              </div>
+            </a>
+            <p
+              style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;">
+              <a href="https://www.instagram.com/reel/Dc3mwqxKmCX/?utm_source=ig_embed&amp;utm_campaign=loading"
+                style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none;"
+                target="_blank">A post shared by RaitRackets (@raitrackets)</a>
+            </p>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <main id="services" class="wrap">
+    <div class="waitlist-contact">
+      <a href="ootenimekiri/alustan.html" class="waitlist-button waitlist-button--contact">Liitun ootenimekirjaga</a>
+    </div>
+    <section class="card center-contact">
+      <h2 class="contact-title">Kontakt</h2>
+      <div>
+        <address>
+          <a href="mailto:info@creatissimi.eu" class="contact-email">info@creatissimi.eu</a>
+        </address>
+      </div>
+    </section>
+    <div class="card about-grid">
+      <section class="card">
+        <div class="about-grid--inline">
+          <h2 class="services-title">Teenused</h2>
+          <a href="materjalid/hind.html" class="calc-button">Avan kalkulaatori</a>
+        </div>
+        <div class="price-list">
+          <article class="price-row">
+            <h3 class="price-title">Sisuloome</h3>
+            <p class="muted-small price-description">Videoproduktsioon ja spordifotograafia</p>
+            <ul class="muted-small price-description">
+              <li>99€ lühivideo kohta</li>
+              <li>299€ iga spordifotograafia sessioon</li>
+              <li>99€ tunnis lisaaeg, kui kohapeal viibimine võtab kauem kui 1 tund</li>
+              <li>Asukohatasu: Tartu - 0€; Võru - 142€ ; Tallinn - 372€</li>
+            </ul>
+          </article>
+          <article class="price-row">
+            <h3 class="price-title">Sotsiaalmeedia haldus</h3>
+            <p class="muted-small price-description">Sisukalender, sõnumitele vastamine ja sponsorisuhtlus</p>
+            <ul class="muted-small price-description">
+              <li>49€ ühekordne lepingutasu</li>
+              <li>99€ kuus: DMidele vastamine</li>
+              <li>49€ kuus: igakuise sisukalendri haldamine</li>
+              <li>9€ iga 30-minutilise kõne/koosoleku kohta</li>
+              <li>299€ olemasoleva Instagrami profiili ümberbrändimine</li>
+              <li>299€ uue Instagrami profiili loomine</li>
+              <li>49€ kuus: sponsoritega suhtlemine</li>
+            </ul>
+          </article>
+          <article class="price-row">
+            <div class="about-grid--inline">
+              <h3 class="price-title">QR-koodi generaator</h3>
+              <a href="qr" class="qr-button">Avan ✨</a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="card about-card">
+        <div class="about-inner">
+          <div class="about-text">
+            <h2 class="services-title">Firmast</h2>
+            <p class="muted">Olen Elisabeth ja juhin Creatissimi Marketingut. Aitan Tartu spordiettevõtetel ja ürituste korraldajatel sotsiaalmeedias silma paista fotode, videote ja Instagrami haldusega.</p>
+          </div>
+
+          <div class="about-image">
+            <img srcset="images/about.jpeg_360.webp 640w,
+                      images/about.jpeg_480.webp 854w,
+                      images/about.jpeg_720.webp 1280w,
+                      images/about.jpeg_1080.webp 1920w" sizes="(max-width: 640px) 360px,
+                     (max-width: 854px) 480px,
+                     (max-width: 1280px) 720px,
+                     1080px" src="images/about.jpeg_1080.webp" alt="Elisabeth">
+
+            <p>Elisabeth Räni</p>
+            <a href="https://linkedin.com/in/elisabethr2ni" target="_blank">
+              <img src="in.svg" alt="LinkedIn Logo" class="linkedin-icon">
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap">
+    <div class="footer-divider"></div>
+    <div class="footer-contacts">
+      <div class="left-contact">
+        <a href="https://instagram.com/creatissimi_marketing/" target="_blank">
+          <img src="insta.svg" alt="Instagram Logo" class="instagram-icon">
+        </a>
+        <p>©2026 Creatissimi</p>
+        <div class="footer-resources">
+          <h4>Materjalid</h4>
+          <ul>
+            <li><a href="materjalid/video_marketing.html">Orgaaniline videoturundus: näpunäited tõhusaks sisuloomeks</a></li>
+            <li><a href="materjalid/spordifoto.html">Särikolmnurk spordifotograafias</a></li>
+            <li><a href="materjalid/sisukalender.html">Sotsiaalmeedia sisukalender</a></li>
+            <li><a href="materjalid/kutse_tegevusele.html">Psühholoogia tõhusate CTA-de jaoks</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="right-contact">
+        <p>Creatissimi Marketing OÜ</p>
+        <p>Reg. kood 17319361</p>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+
+      const nav = document.querySelector('.topbar');
+      const updateNavOnScroll = () => {
+        if (window.scrollY > 80) {
+          nav.classList.add("topbar--shadow");
+          nav.classList.add("topbar--scrolled");
+        } else {
+          nav.classList.remove("topbar--shadow");
+          nav.classList.remove("topbar--scrolled");
+        }
+      };
+      window.addEventListener('scroll', updateNavOnScroll, { passive: true });
+      updateNavOnScroll();
+
+      const isTouch = ('ontouchstart' in window) || navigator.maxTouchPoints > 0;
+      const carouselTiles = document.querySelectorAll('.carousel-item');
+
+      function toggleVideo(vid) {
+        if (vid.paused) {
+          vid.play();
+        } else {
+          vid.pause();
+          vid.currentTime = 0;
+        }
+      }
+
+      carouselTiles.forEach(tile => {
+        const vid = tile.querySelector('video');
+        vid.muted = true;
+        vid.loop = true;
+        tile.addEventListener('mouseenter', () => {
+          if (isTouch) return;
+          vid.play().catch(() => { });
+        });
+        tile.addEventListener('mouseleave', () => {
+          if (isTouch) return;
+          vid.pause(); vid.currentTime = 0;
+        });
+        tile.addEventListener('click', () => {
+          if (isTouch) {
+            if (vid.paused) vid.play(); else { vid.pause(); vid.currentTime = 0; }
+          } else {
+            if (vid.paused) vid.play(); else { vid.pause(); vid.currentTime = 0; }
+          }
+        });
+        tile.addEventListener('touchstart', (e) => {
+          e.preventDefault(); // Prevent mouse click behavior
+          toggleVideo(vid);
+        });
+      });
+
+      // Carousel tap-to-play and single-play
+      const carouselTrack = document.getElementById('carouselTrack');
+      if (carouselTrack) {
+        carouselTrack.addEventListener('click', (e) => {
+          const tile = e.target.closest('.carousel-item');
+          if (!tile) return;
+          const vid = tile.querySelector('video');
+          document.querySelectorAll('.carousel video').forEach(v => { if (v !== vid) { v.pause(); v.currentTime = 0 } });
+          if (vid.paused) { vid.play(); } else { vid.pause(); vid.currentTime = 0; }
+        });
+      }
+    })();
+
+    // Simple carousel swipe / drag and arrow controls
+    (function () {
+      const track = document.getElementById('carouselTrack');
+      const prev = document.getElementById('prevBtn');
+      const next = document.getElementById('nextBtn');
+      if (!track) return;
+
+      let isDown = false, startX = 0, scrollStart = 0;
+      track.addEventListener('pointerdown', (e) => {
+        isDown = true; track.setPointerCapture(e.pointerId);
+        startX = e.clientX; scrollStart = track.scrollLeft;
+        track.style.scrollBehavior = 'auto';
+      });
+      track.addEventListener('pointermove', (e) => {
+        if (!isDown) return;
+        const dx = startX - e.clientX;
+        track.scrollLeft = scrollStart + dx;
+      });
+      track.addEventListener('pointerup', (e) => {
+        isDown = false; track.releasePointerCapture(e.pointerId);
+        track.style.scrollBehavior = 'smooth';
+        snapToClosest();
+      });
+      track.addEventListener('pointercancel', () => {
+        isDown = false; track.style.scrollBehavior = 'smooth'; snapToClosest();
+      });
+
+      function snapToClosest() {
+        const items = Array.from(track.children);
+        const center = track.scrollLeft + track.offsetWidth / 2;
+        let closest = items[0];
+        let minDiff = Infinity;
+        items.forEach(it => {
+          const left = it.offsetLeft + it.offsetWidth / 2;
+          const diff = Math.abs(left - center);
+          if (diff < minDiff) { minDiff = diff; closest = it; }
+        });
+        // align center
+        const left = closest.offsetLeft + (closest.offsetWidth - track.offsetWidth) / 2;
+        track.scrollTo({ left: left, behavior: 'smooth' });
+      }
+
+      prev.addEventListener('click', () => {
+        moveBy(-1);
+      });
+      next.addEventListener('click', () => {
+        moveBy(1);
+      });
+
+      function moveBy(dir) {
+        const items = Array.from(track.children);
+        const center = track.scrollLeft + track.offsetWidth / 2;
+        let index = 0;
+        let minDiff = Infinity;
+        items.forEach((it, i) => {
+          const left = it.offsetLeft + it.offsetWidth / 2;
+          const diff = Math.abs(left - center);
+          if (diff < minDiff) { minDiff = diff; index = i; }
+        });
+        let target = Math.min(items.length - 1, Math.max(0, index + dir));
+        const left = items[target].offsetLeft + (items[target].offsetWidth - track.offsetWidth) / 2;
+        track.scrollTo({ left: left, behavior: 'smooth' });
+      }
+
+    })();
+  </script>
+  <script async src="//www.instagram.com/embed.js"></script>
+
+</body>
 
 </html>

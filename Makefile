@@ -2,6 +2,19 @@
 gen:
 	python3 translate_tokens.py index.template.html translations_et.json index.et.html
 	python3 translate_tokens.py index.template.html translations_en.json index.en.html
+	cp index.et.html index.html
+
+.PHONY: check
+check: gen
+	python3 -m json.tool translations_et.json > /dev/null
+	python3 -m json.tool translations_en.json > /dev/null
+	@if grep -nE '\{\{[[:space:]]*ABC:' index.html index.et.html index.en.html; then \
+		echo "Untranslated template tokens found in generated homepage." >&2; \
+		exit 1; \
+	else \
+		echo "Generated homepages contain no untranslated template tokens."; \
+	fi
+	git diff --check -- Makefile index.html index.template.html index.en.html index.et.html translations_en.json translations_et.json
 
 file = $(input)
 
